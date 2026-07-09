@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR4k0028/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0028/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0028_000-kf.yaml, hash: 'sha256:3be8162872bbf57eb7e924c865570d5df1effc445bf6969067dfd4a6c84449eb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0028_000-kf.markers.yaml, hash: 'sha256:b1b4db715bdd60d12aef675e56a67fe70c76b9d464879860b847e6349dac6a01'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0028_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 28450
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 靖康紀聞
+  identifiers:
+    krp: KR4k0028
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0028.xml
+  edition:
+    short: kf
+hash: sha256:a874ae2c7b76ce8d5c2351bc8cb8e15756c1cc418679274ea732ab66dbfe4250
